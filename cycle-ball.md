@@ -102,6 +102,8 @@ c) Alle Masse sind Außenmaße.
 Der 8 m - und der 0,5 m - Kreis ist nur notwendig, wenn auch Kunstradsport-Wettbewerbe ausgetragen werden.
 Auf der schraffierten Fläche ist Bodenwerbung gestattet, die Bodenbeschaffenheit muss aber gleich wie auf der übrigen Fläche sein.
 
+![Spielfeld mit Maßen und Markierungen](images/spielfeld.png)
+
 **Spielfeldmaße (Zeichnung):**
 - Spielfeld: 14,00 m x 11,00 m
 - Strafraum: 2 x 2 m (Viertelkreis mit r = 2 m an jeder Torseite)
@@ -125,6 +127,8 @@ Bei der Befestigung der Netze ist eine Verletzungsgefahr zu vermeiden. (Kabelbin
 c) Die Tore dürfen am Boden nicht fest verankert werden.
 
 d) Die nachfolgende Skizze ist eine Konstruktions-Empfehlung.
+
+![Konstruktions-Empfehlung Tor](images/tor.png)
 
 **Tormaße (Zeichnung):**
 - Lichtes Maß = 200 cm (Breite und Höhe)
@@ -682,11 +686,11 @@ c) Einsprüche gegen das Spielfeld, den Ball, die Tore usw., müssen vor dem Spi
 
 ## Anhang 1: Handzeichen Kommissäre 2er Radball
 
-| Bild | Bedeutung |
-|------|-----------|
-| Bild 1 | Tor (Kommissär zeigt mit ausgestrecktem Arm auf den Mittelpunkt) |
-| Bild 2 | Vorteil (Arm nach oben gestreckt) |
-| Bild 4 | Spielverzögerung (Hand nach oben gestreckt) |
-| Bild 5 | Ungültiges Tor (Hand seitlich wischend) |
-| Bild 6 | Time out (Hände über dem Kopf zu einem T geformt) |
+| Bild | Handzeichen | Bedeutung |
+|------|-------------|-----------|
+| Bild 1 | <img src="images/handzeichen-1-tor.jpg" alt="Bild 1 – Tor" width="120"> | Tor (Kommissär zeigt mit ausgestrecktem Arm auf den Mittelpunkt) |
+| Bild 2 | <img src="images/handzeichen-2-vorteil.jpg" alt="Bild 2 – Vorteil" width="120"> | Vorteil (Arm nach oben gestreckt) |
+| Bild 4 | <img src="images/handzeichen-4-spielverzoegerung.jpg" alt="Bild 4 – Spielverzögerung" width="120"> | Spielverzögerung (Hand nach oben gestreckt) |
+| Bild 5 | <img src="images/handzeichen-5-ungueltiges-tor.jpg" alt="Bild 5 – Ungültiges Tor" width="120"> | Ungültiges Tor (Hand seitlich wischend) |
+| Bild 6 | <img src="images/handzeichen-6-time-out.jpg" alt="Bild 6 – Time out" width="120"> | Time out (Hände über dem Kopf zu einem T geformt) |
 
