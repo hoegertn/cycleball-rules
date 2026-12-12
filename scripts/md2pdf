@@ -137,6 +137,8 @@ hr {
 }
 
 img { max-width: 100%; }
+td img { width: 3cm; }
+p > img { display: block; margin: 0 auto; max-height: 15cm; width: auto; }
 
 ul, ol {
     margin: 0.3em 0;
@@ -166,6 +168,6 @@ cat >> "$TMPHTML" << 'HTMLEOF'
 HTMLEOF
 
 # Convert to PDF
-weasyprint "$TMPHTML" "$OUTPUT_FILE"
+weasyprint --base-url "$REPO_ROOT/" "$TMPHTML" "$OUTPUT_FILE"
 
 echo "Created: $OUTPUT_FILE"

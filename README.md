@@ -10,6 +10,7 @@ Radball-Reglements als Markdown, mit Skripten zur PDF-Erzeugung.
 | [cycle-ball-5er.md](cycle-ball-5er.md) | Reglement Fünfer-Radball |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen am Reglement |
 | [sources/](sources/) | Original-PDFs von UCI, BDR und Swiss Cycling |
+| [images/](images/) | Abbildungen (Spielfeld, Tor, Handzeichen), entnommen aus `sources/regl-zweier-radball_2018.pdf` |
 | [scripts/](scripts/) | PDF-Erzeugung |
 
 ## PDF erzeugen
