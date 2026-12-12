@@ -11,7 +11,7 @@
 - **2.12 Nr. 2) 4-Meter-Ball:** Der sichere Stand gilt als verlassen, wenn der Spieler absichtlich beide Füße bewegt. Absichtliches Aufhalten mit dem Rad führt nur dann nicht zu einem 4-Meter-Ball, wenn mindestens eine Hand am Lenker ist.
 - **2.12 Nr. 6) 4-Meter-Ball:** Gilt nur noch, wenn der Spieler den Ball neben seinem Vorderrad hat.
 
-Überarbeitung nach Durchsicht des Reglements (Prof. Dr. Patrick Meier, 2. Dezember 2026, Quelle: `sources/UCI-Reglement-Zweier-Radball-2027_PM.docx`):
+Überarbeitung des Reglements durch Prof. Dr. Patrick Meier, 2. Dezember 2026 für German Cycling:
 
 - **1.2 a) Kampfgerichte:** Ein oder zwei Kommissäre auf dem Spielfeld statt mindestens zwei. Der Zusatz "mit gleichen Befugnissen" entfällt.
 - **1.9 b) Tretlager:** Mindestabstand vom Kettenrad zum Boden ist 218 mm statt 220 mm +/- 2 mm.
