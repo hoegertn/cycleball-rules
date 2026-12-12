@@ -2,9 +2,6 @@
 
 Gültig ab 01. Januar 2027
 
-- **UCI** — Union Cycliste Internationale
-- **CCS** — UCI - Commission de Cyclisme en Salle / UCI - Hallenradsport-Kommission
-
 ---
 
 ## Inhaltsübersicht
@@ -35,7 +32,7 @@ Gültig ab 01. Januar 2027
   - [2.9 Torverteidigung](#29-torverteidigung)
   - [2.10 Strafraum](#210-strafraum)
   - [2.11 Freischlag](#211-freischlag)
-  - [2.12 4m Ball](#212-4m-ball)
+  - [2.12 4-Meter-Ball](#212-4-meter-ball)
   - [2.13 Pfeifsignale](#213-pfeifsignale)
   - [2.14 Reklamieren / Ungebührliches Benehmen / Grobe Unsportlichkeiten / Verwarnungen](#214-reklamieren--ungebührliches-benehmen--grobe-unsportlichkeiten--verwarnungen)
   - [2.15 Verletzungen und Ausscheiden von Spielern oder Mannschaften](#215-verletzungen-und-ausscheiden-von-spielern-oder-mannschaften)
@@ -43,10 +40,9 @@ Gültig ab 01. Januar 2027
   - [3.1 Ergebnis](#31-ergebnis)
   - [3.2 Punktwertung](#32-punktwertung)
   - [3.3 Punktgleichheit / Entscheidungsspiele](#33-punktgleichheit--entscheidungsspiele)
-  - [3.4 4 Meter - Schießen](#34-4-meter---schießen)
+  - [3.4 4-Meter-Schießen](#34-4-meter-schießen)
   - [3.5 Einsprüche / UCI-Reglement](#35-einsprüche--uci-reglement)
 - [Anhang 1: Handzeichen Kommissäre 2er Radball](#anhang-1-handzeichen-kommissäre-2er-radball)
-- [Anhang 2: UCI Ranglisten, Weltmeisterschaften und UCI Radball-Weltcup](#anhang-2-uci-ranglisten-weltmeisterschaften-und-uci-radball-weltcup)
 
 ---
 
@@ -54,13 +50,13 @@ Gültig ab 01. Januar 2027
 
 ### 1.1 Wettkampfart
 
-Das Zweier-Radballspiel wird in Hallen oder Sälen gespielt. Als Böden sind geeignet: Holz-, Parkett-, Span-, Pavatexplatten- oder auch Kunststoffböden. Der Boden muss flächenelastisch sein.
+Das Zweier-Radballspiel wird in Hallen oder Sälen gespielt. Als Böden sind geeignet: Holz-, Parkett-, Spanplatten oder auch Kunststoffböden. Der Boden muss flächenelastisch sein.
 
 Es spielen zwei Mannschaften mit je zwei Spielern gegeneinander.
 
 ### 1.2 Kampfgerichte
 
-a) Für die Durchführung der Radball-Wettbewerbe müssen mindestens zwei Kommissäre mit gleichen Befugnissen auf dem Spielfeld sein. Dazu mindestens ein Zeitnehmer und ein Schriftführer am Kampfgericht.
+a) Für die Durchführung der Radball-Wettbewerbe müssen einer oder zwei Kommissäre auf dem Spielfeld sein. Dazu ist mindestens ein Zeitnehmer und ein Schriftführer am Kampfgericht erforderlich.
 
 b) Wenn kein Chief-Kommissär eingesetzt wurde, muss einer der Kommissäre als Chief-Kommissär bestimmt werden.
 Er ist für die ordnungsgemäße Durchführung des gesamten Spieltages oder Turniers verantwortlich.
@@ -68,7 +64,7 @@ Er ist für die ordnungsgemäße Durchführung des gesamten Spieltages oder Turn
 c) Die Kommissäre sind für die reglementgemäße Durchführung des Spieles verantwortlich.
 
 d) Der Zeitnehmer hat die Aufgabe, die Spielzeit festzuhalten, das Spiel bei Halbzeit und am Ende deutlich abzupfeifen oder dies mittels eines lauten Tons (Horn) bekannt zu geben, nach Angaben des Kommissärs die Zeit anzuhalten. Die Zeitangabe des Zeitnehmers ist entscheidend.
-Er hat bei Halbzeit die Pausenzeit zu beobachten. Signal nach 1'45".
+Er hat bei Halbzeit die Pausenzeit zu beachten. Signal nach 1'45".
 
 e) Der Schriftführer notiert die erzielten Tore und führt die Ergebnislisten. Der Schriftführer oder ein Sprecher gibt die Resultate und weitere Informationen bekannt.
 
@@ -86,7 +82,7 @@ d) Auf allen Seiten des Spielfeldes sollte min. 0,60 m freier Raum sein. Maß zw
 
 a) Die gesamte Spielfläche ist mit einer schrägen Bande aus Holz oder Kunststoff einzufassen.
 
-b) Die Bande muss die folgenden Masse haben:
+b) Die Bande muss die folgenden Maße haben:
 - Höhe = 0,30 m
 - Winkel gegen außen = 65° - 70° gegenüber dem Boden
 - Die obere Kante muss abgerundet sein.
@@ -131,16 +127,16 @@ c) Die Tore dürfen am Boden nicht fest verankert werden.
 d) Die nachfolgende Skizze ist eine Konstruktions-Empfehlung.
 
 **Tormaße (Zeichnung):**
-- Lichtmass = 200 cm (Breite und Höhe)
+- Lichtes Maß = 200 cm (Breite und Höhe)
 - Rohrdurchmesser: 3 - 5 cm
 - Tiefe: 60 - 80 cm
-- Spannzeil oben
+- Spannseil oben
 - Gummizapfen unten
 
 ### 1.7 Ball
 
 Die Radballoberfläche muss aus Stoff gefertigt sein und einen Durchmesser von 17 - 18 cm und volle Kugelform haben.
-Das Gewicht muss mindestens 500 gr. und maximal 600 gr. betragen.
+Das Gewicht muss mindestens 500 gr. und darf maximal 600 gr. betragen.
 Ob ein Ball noch spielfähig ist, entscheidet der jeweilige Kommissär.
 
 ### 1.8 Sportbekleidung
@@ -153,7 +149,7 @@ Beide Spieler einer Mannschaft müssen den gleichen Sportdress tragen.
 
 b) Es müssen Sportschuhe getragen werden. Zusätzlich müssen Socken, Strümpfe oder Stulpen getragen werden, die unmittelbar bis zum Knie reichen.
 
-c) Dabei sollten Sportschuhe, die die Knöchel schützen oder Knöchelprotektoren sowie Schienbeinschoner getragen werden.
+c) Dabei sollen Sportschuhe, die die Knöchel schützen oder Knöchelprotektoren sowie Schienbeinschoner getragen werden.
 
 d) Es dürfen Handschuhe, sowie Schweißbänder getragen werden, ebenso ist das Tragen eines Radhelmes erlaubt.
 
@@ -183,17 +179,17 @@ Bei den Muffen und Rohrverbindungen dürfen keine Verstärkungen oder Verbauunge
 
 Neue Konstruktionen von Radballrädern, die von dieser Norm abweichen, müssen von der UCI genehmigt werden.
 
-b) **Tretlager:** Der Abstand vom tiefsten Punkt des vorderen Kettenrades bis zum Boden, muss mindestens 220 mm +/- 2 mm betragen.
+b) **Tretlager:** Der Abstand vom tiefsten Punkt des vorderen Kettenrades bis zum Boden, muss mindestens 218 mm betragen.
 
-c) **Kurbeln:** Die Länge der Kurbeln von Mitte Tretlagerachse bis Mitte Pedalachse muss 135 - 170 mm messen.
+c) **Kurbeln:** Die Länge der Kurbeln von der Mitte der Tretlagerachse bis zur Mitte der Pedalachse muss 135 - 170 mm messen.
 
 d) **Lenker:** Die Breite des Lenkers darf an den Griffenden 380 mm (Außenmaß) nicht überschreiten. Die Enden der Lenkerholme müssen abgerundet und verschlossen sein, damit Verletzungen vermieden werden.
 
-e) **Sattel:** Es können Leder- oder Kunststoffsättel verwendet werden, deren Länge 300 mm und die Breite 200 mm nicht überschritten werden darf. Der Sattel muss unmittelbar über dem Sattelrohr (Verlängerung des oberen Rahmenrohres) angebracht werden. Die Oberkante des Sattels darf zwischen 0 bis 100 mm über dem Rahmenrohr sein. Ohne Sattel darf nicht gespielt werden.
+e) **Sattel:** Es können Leder- oder Kunststoffsättel verwendet werden, deren Länge 300 mm und die Breite 200 mm nicht überschreiten darf. Der Sattel muss unmittelbar über dem Sattelrohr (Verlängerung des oberen Rahmenrohres) angebracht werden. Die Oberkante des Sattels darf zwischen 0 bis 100 mm über dem Rahmenrohr sein. Ohne Sattel darf nicht gespielt werden.
 
 f) **Pedale:** Die Pedale müssen mit Gummi oder Kunststoff überzogen sein, die über das Metall hinausreichen.
 
-g) **Laufräder:** Vorder- und Hinterrad müssen im Durchmesser gleich sein, keinesfalls größer als 26 Zoll und nicht kleiner als 20 Zoll. Die Laufrad-Durchmesser von Hinter- und Vorderrad dürfen entsprechend der DIN Norm 7168 i.e. für 26" Laufräder +/- 3mm voneinander abweichen. Es sind nur Speichenräder zulässig, keine Scheibenräder.
+g) **Laufräder:** Vorder- und Hinterrad müssen im Durchmesser gleich sein, sie dürfen keinesfalls größer als 26 Zoll und nicht kleiner als 20 Zoll sein. Die Laufrad-Durchmesser von Hinter- und Vorderrad dürfen entsprechend der DIN-Norm 7168 i.e. für 26" Laufräder +/- 3mm voneinander abweichen. Es sind nur Speichenräder zulässig, keine Scheibenräder.
 
 h) **Übersetzung:** Eine Kurbelumdrehung muss das Rad mindestens 2,00 m bis maximal 3,20 m fortbewegen.
 
@@ -205,9 +201,9 @@ Mit einem defekten, andere Spieler gefährdenden Fahrrad darf nicht weitergespie
 Stellt der Kommissär fest, dass ein Fahrrad wegen eventueller Verletzungsgefahr ausgewechselt werden sollte, kann er den Wechsel des Rades anordnen, nachdem er zuvor die Zeit angehalten hat.
 Der betroffene Spieler muss das Spiel jedoch sofort mit einem Ersatzrad fortsetzen. Es darf nicht gewartet werden, bis das defekte Rad wieder repariert ist.
 
-Der Wechsel des Fahrrades muss außerhalb des Spielfeldes an der eigenen Torauslinie (Coachingzone) vorgenommen werden und darf den Gegner nicht behindern. Bei nicht Beachtung – Ermahnung, im Wiederholungsfall „Gelbe Karte".
+Der Wechsel des Fahrrades muss außerhalb des Spielfeldes an der eigenen Torauslinie (Coachingzone) vorgenommen werden und darf den Gegner nicht behindern. Bei Nicht-Beachtung ist eine Ermahnung, im Wiederholungsfall eine „Gelbe Karte" auszusprechen.
 
-Betreuer dürfen während der laufenden Spielzeit (das Spiel ist dabei nicht durch den Kommissär unterbrochen) das Spielfeld (über die Bande) nicht betreten bzw. nicht von außen eingreifen. Geschieht dies trotzdem und wird dabei das Spiel beeinflusst, wird ihr Team mit einem 4m Ball bestraft.
+Betreuer dürfen während der laufenden Spielzeit (das Spiel ist dabei nicht durch den Kommissär unterbrochen) das Spielfeld (über die Bande) nicht betreten bzw. nicht von außen eingreifen. Geschieht dies trotzdem und wird dabei das Spiel beeinflusst, wird ihr Team mit einem 4-Meter-Ball bestraft.
 
 ### 1.11 Spieleinteilung
 
@@ -223,7 +219,7 @@ a) Es wird in den folgenden Altersklassen gespielt:
 | Jugendklasse | bis 16 Jahre | U 17 |
 | Juniorenklasse | bis 18 Jahre | U 19 |
 | Eliteklasse | ab 19 Jahre | Elite |
-| Junge Eliteklasse | bis 23 Jahre | U 23 |
+| Jung-Eliteklasse | bis 23 Jahre | U 23 |
 
 Die Klasse bezieht sich auf den Jahrgang, d.h. in dem Jahr, in welchem ein Spieler z.B. 18 Jahre alt wird, darf dieser das ganze Jahr in der Juniorenklasse U 19 spielen.
 Die Altersklassen können von den Nationalverbänden weiter unterteilt oder bei kleiner Beteiligung zusammengefasst werden.
@@ -243,12 +239,12 @@ c) Die Spielzeiten der Entscheidungsspiele dauern jeweils eine Halbzeit (ohne Se
 
 d) Die Zeit beim Seitenwechsel darf zwei Minuten nicht überschreiten. Verstöße hiergegen sind, nach zweimaliger Aufforderung, mit einer Verwarnung der betreffenden Mannschaft (beide Spieler) zu ahnden. Leisten die Spieler der Aufforderung trotzdem keine Folge, wird eine zweite Verwarnung ausgesprochen und somit das Spiel abgebrochen.
 
-e) Bei absichtlicher Spielzeitvergeudung, Spielpausen, an denen ein Spieler oder eine Mannschaft die Schuld trägt wird das Spiel unterbrochen. Der Kommissär gibt dem Zeitnehmer die nachzuspielende Zeit (mindestens 20 Sek.) bekannt.
+e) Bei absichtlicher Spielzeitvergeudung und Spielpausen, an denen ein Spieler oder eine Mannschaft die Schuld trägt, wird das Spiel unterbrochen. Der Kommissär gibt dem Zeitnehmer die nachzuspielende Zeit (mindestens 20 Sek.) bekannt.
 Die Restspielzeit muss laut bekannt gegeben werden. Bei elektronischer Zeitanzeige kann auf eine Zeitansage verzichtet werden.
 Der Kommissär gibt anschließend durch Pfeifsignal das Spiel wieder frei. (Es muss auch bei einem Ausball angepfiffen werden.)
 
 f) Ist das Spiel in der ersten Halbzeit zu früh oder zu spät abgepfiffen worden, muss die zweite Halbzeit entsprechend gekürzt oder verlängert werden.
-Bei Meinungsverschiedenheit betreffend die richtige Spielzeit, ist stets die vom Zeitnehmer genommene Zeit maßgebend. Bei Halbzeit und Spielende ist immer der Beginn des vom Zeitnehmer abgegebenen Pfiffes oder anderen Signals maßgebend.
+Bei Meinungsverschiedenheit betreffend die richtige Spielzeit, ist stets die vom Zeitnehmer genommene Zeit maßgebend. Bei Halbzeit und Spielende ist immer der Beginn des vom Zeitnehmer abgegebenen Pfiffs oder anderen Signals maßgebend.
 Tore aus einer irrtümlich verlängerten Spielzeit werden nicht annulliert. Wird der Schlusspfiff zu früh abgegeben, wird die restliche Spielzeit nach Bekanntgabe noch nachgespielt. Bei Zeitunstimmigkeiten entscheidet der Kommissär nach Absprache mit dem Zeitnehmer.
 
 Ist nach dem Abpfiff des Zeitnehmers noch ein Schlag nötig, wird dieser noch ausgeführt und danach das Spiel durch den Kommissär abgepfiffen.
@@ -261,15 +257,16 @@ Ist nach dem Abpfiff des Zeitnehmers noch ein Schlag nötig, wird dieser noch au
 
 a) Die Spielfeldmarkierungen sind neutral.
 
-b) Die Spieler dürfen den Ball durch Schläge mit den Rädern ins gegnerische Tor treiben, eine Hand muss sich dabei am Lenker befinden und ein Fuss auf dem Pedal. Ist dies nicht der Fall, ist das erzielte Tor ungültig. In diesem Fall führt die Aktion auch zu keinem 4-Meter oder Eckball. Das Spiel muss dann mit einem Ausball von der rechten Eckmarkierung fortgesetzt werden.
+b) Die Spieler dürfen den Ball durch Schläge mit den Rädern ins gegnerische Tor treiben, eine Hand muss sich dabei am Lenker befinden und ein Fuß auf dem Pedal. Ist dies nicht der Fall, ist das erzielte Tor ungültig. In diesem Fall führt die Aktion auch zu keinem 4-Meter- oder Eckball. Das Spiel muss dann mit einem Ausball von der rechten Eckmarkierung fortgesetzt werden.
 Das Abprallen des Balles vom Rad oder Körper eines Spielers ist daher als gültiger Schlag zu werten. Kopfbälle sind zulässig.
 
-c) Das Behindern des Gegners (absichtliches Anfahren, Stoßen, Festhalten oder Anfassen), das Stützen an den Torpfosten oder eine Wand, das Abstützen des Mitspielers mit den Händen oder dem Körper, lautes Rufen (innerhalb der Mannschaft, vom und zum Betreuer, gegenüber dem Gegner oder anderen Personen), Reklamieren (gegenüber dem Partner, Gegner, Kommissär, Kampfgericht, Betreuer oder Zuschauer) gelten als Verstöße gegen die Regeln und werden bestraft.  
-Bewegt sich ein Spieler der angreifenden Mannschaft, ohne den Ball zu besitzen, aktiv in den direkten Weg des Verteidigers, der in Richtung Ball fährt und behindert diesen dadurch, liegt ein Sperren vor, das zu einem Freischlag führt.
+c) Das Behindern des Gegners (absichtliches Anfahren, Stoßen, Festhalten oder Anfassen), das Stützen an den Torpfosten oder eine Wand, das Abstützen des Mitspielers mit den Händen oder dem Körper, lautes Rufen (innerhalb der Mannschaft, vom und zum Betreuer, gegenüber dem Gegner oder anderen Personen), Reklamieren (gegenüber dem Partner, Gegner, Kommissär, Kampfgericht, Betreuer oder Zuschauer) gelten als Verstöße gegen die Regeln und werden bestraft.
 
-Sperren bedeutet, dass der nicht ballführende Angreifer den Verteidiger daran hindert, an den Ball zu kommen. Dabei gilt:
+Bewegt sich ein Spieler der angreifenden Mannschaft, ohne den Ball zu besitzen, aktiv im direkten Weg des Verteidigers, der in Richtung Ball fährt und behindert diesen dadurch, liegt ein Sperren vor, das zu einem Freischlag führt.
 
-1. Nähe: Der Verteidiger muss den nicht ballführenden Angreifer erreichen können.
+Sperren bedeutet, dass der nicht ballführende Angreifer den Verteidiger daran hindert, an den Ball zu kommen. Dabei gelten folgende Voraussetzungen:
+
+1. Nähe: Der Verteidiger muss den nicht ballführenden Angreifer unmittelbar erreichen können.
 2. Richtung: Der Verteidiger muss mit seinem Vorderrad auf den Ball zeigen.
 3. Bewegung: Im Moment des Sperrens müssen beide Spieler in Bewegung sein.
 
@@ -300,12 +297,12 @@ Nach einem Tor hat immer die Mannschaft Anspiel, die das Tor erhalten hat.
 a) Der Ball ist bei Beginn des Spieles, nach dem Seitenwechsel und nach jedem gültigen Tor auf den Mittelpunkt zu legen.
 
 b) Bei Spielbeginn in der 1. und 2. Halbzeit, sowie nach einem Tor können sich die verteidigenden Spieler im ganzen Spielfeld aufhalten, außer im gegnerischen Strafraum und im Mittelkreis.
-Die angreifenden Spieler können sich im ganzen Spielfeld aufhalten, außer im gegnerischen Strafraum, da dies als Abseits gilt.
+Die angreifenden Spieler können sich im ganzen Spielfeld aufhalten, außer im gegnerischen Strafraum.
 Nach dem Anpfiff dürfen die angreifenden Spieler den Ball anspielen. Der Ball kann vom Anspielenden mehrmals berührt werden.
 Der Verteidiger darf den Mittelkreis erst befahren, wenn der Ball vom Angreifer berührt wurde.
 
 c) Befindet sich beim Anspiel (Zeitpunkt der Ballberührung) ein Spieler der Gegenpartei im Mittelkreis, so führt dies zu einem Freischlag auf der Stelle des Mittelkreises, die dem gegnerischen Tor am nächsten liegt.
-Der Kommissär hat aber die Möglichkeit, "Vorteil" laufen zu lassen, wenn die anspielende Mannschaft ihr Angriffspiel ungehindert fortsetzen kann.
+Der Kommissär hat aber die Möglichkeit, "Vorteil" laufen zu lassen, wenn die anspielende Mannschaft ihr Angriffsspiel ungehindert fortsetzen kann.
 
 ### 2.3 Spielunterbrechung / Pfeifsignale / Neutralball
 
@@ -354,9 +351,9 @@ c) Stört ein abgekommener Spieler die Spielentwicklung durch Liegen- oder Stehe
 d) Hat ein im Strafraum befindlicher Spieler den Boden berührt oder sich an den Torpfosten gestützt, so muss er sofort den Strafraum verlassen und hinter die Torauslinie fahren oder laufen, bevor er wieder spielberechtigt ist.
 Derselbe muss dabei mit der Auflagefläche beider Räder den Strafraum verlassen und ist erst wieder spielberechtigt, wenn er die Torauslinie außerhalb des Strafraumes mit einer Auflagefläche eines Rades überquert.
 
-e) Bleibt ein nicht spielberechtigter Torverteidiger im Strafraum, so ist ein 4m Ball zu geben, wenn dieser oder sein Fahrrad den Ball berührt oder den Gegner behindert.
+e) Bleibt ein nicht spielberechtigter Torverteidiger im Strafraum, so ist ein 4-Meter-Ball zu geben, wenn dieser oder sein Fahrrad den Ball berührt oder den Gegner behindert.
 
-f) Verstöße beim Torauslinien fahren sind im Spielfeld mit Freischlag, im Strafraum mit 4m Ball zu ahnden.
+f) Verstöße beim Torauslinien fahren sind im Spielfeld mit Freischlag, im Strafraum mit 4-Meter-Ball zu ahnden.
 
 ### 2.6 Torschlag
 
@@ -384,10 +381,10 @@ d) Ein Ausball, ob auf der Längsseite oder neben dem Tor erfolgt, wird nach Abl
 
 a) Wird der Ball von einem Spieler, dessen Körper oder Rad über die eigene Torauslinie (außerhalb des Tores) befördert, muss der Kommissär das Spiel abpfeifen und den Ball auf der entsprechenden Seite auf die Eckballmarke legen. Ein Eckball ist vom Kommissär anzupfeifen, wenn sich die Spieler richtig aufgestellt haben.
 
-b) Bei Ausführung eines Eckballes hat sich der Tor verteidigende Spieler (Torhüter) mit beiden Rädern innerhalb seines Strafraumes aufzustellen und sein Partner (Feldspieler) muss hinter die Mittellinie, auf die der betreffenden Eckmarke abgekehrten Seite. Außerhalb der gestrichelten Abwehrlinie gilt für ihn der Abstand von 4 m zum Ball. Erst nach erfolgtem Eckschlag darf er die Mittellinie überfahren bzw. darf der Torverteidiger den Strafraum verlassen.
+b) Bei Ausführung eines Eckballes hat sich der Tor verteidigende Spieler (Torhüter) mit beiden Rädern innerhalb seines Strafraumes aufzustellen und sein Partner (Feldspieler) muss hinter die Mittellinie, auf die der betreffenden Eckmarke abgekehrten Seite. Außerhalb der gestrichelten Abwehrlinie gilt für ihn der Abstand von 4 Meter zum Ball. Erst nach erfolgtem Eckschlag darf er die Mittellinie überfahren bzw. darf der Torverteidiger den Strafraum verlassen.
 Der Ball gilt als angeschlagen, wenn er nach dem Pfiff vom Anschlagenden berührt wurde.
 Der zweite Spieler der Eckball schlagenden Mannschaft darf sich weder im gegnerischen Strafraum noch auf der dem Eckball gegenüberliegenden Spielhälfte innerhalb der gegnerischen Abwehrlinie aufhalten.
-Die Mittellinie zwischen 4 m Marke und Strafraumitte wird als gedachte "Mauer" auch im Strafraum weitergeführt.
+Die Mittellinie zwischen 4-Meter-Marke und Strafraumitte wird als gedachte "Mauer" auch im Strafraum weitergeführt.
 Dies bedeutet, dass diese "Mauer" weder vom Angreifer noch vom Verteidiger vor dem Anspiel des Eckballes überragt werden darf. Nicht die Auflagefläche des Rades ist maßgebend, sondern der vorderste Teil des Rades oder Körpers darf diese "Mauer" weder am Boden noch in der Luft überragen.
 
 c) Beim Eckball darf der Ball nur einmal angeschlagen werden.
@@ -395,11 +392,11 @@ Ein angespielter Eckball, der vom Torgehäuse oder von der Spielfeldeinfassung z
 
 d) Ein Eckball muss auch dann noch gespielt werden, wenn vor Ausführung desselben die Spielzeit (bei Halbzeit oder Spielende) abgelaufen ist. Zu einem Tor kann ein nach abgelaufener Spielzeit geschlagener Eckball nur dann führen, wenn der Ball durch den Eckballschlag direkt oder infolge Abwehrfehler des Torverteidigers ins Tor geht. Die beiden anderen Spieler dürfen bei der Ausführung, nach der abgelaufenen Spielzeit, nicht eingreifen, auch nicht täuschend.
 
-e) Ein nach der regulären Spielzeit ausgeführter und vorschriftsmäßig abgewehrter Eckball, welcher über die Torauslinie geht, ergibt keinen weiteren Eckball. Für regelwidrige Abwehr ist 4 m Ball zu verhängen und auszuführen.
+e) Ein nach der regulären Spielzeit ausgeführter und vorschriftsmäßig abgewehrter Eckball, welcher über die Torauslinie geht, ergibt keinen weiteren Eckball. Für regelwidrige Abwehr ist 4-Meter-Ball zu verhängen und auszuführen.
 
 ### 2.9 Torverteidigung
 
-a) Alle Regelverstöße des Torverteidigers innerhalb des Strafraumes müssen mit einem 4m Ball geahndet werden.
+a) Alle Regelverstöße des Torverteidigers innerhalb des Strafraumes müssen mit einem 4-Meter-Ball geahndet werden.
 
 b) Die Torhüter-Funktion kann abwechselnd von beiden Spielern ausgeübt werden.
 Befindet sich der Tor verteidigende Spieler (Torhüter) im Strafraum so darf die Abwehr nur erfolgen wenn beide Füße auf den Pedalen sind. Befindet er sich zusätzlich mit Vorder- und Hinterrad im Strafraum, so darf er auch die Hände zur Abwehr benutzen.
@@ -438,11 +435,11 @@ f) Dabei gehört der Torraum ebenfalls zum Strafraum.
 
 a) Der Freischlag ist die Strafe für Regelverstöße, die außerhalb der Strafräume begangen werden. Der Ball wird vom Kommissär auf die Stelle gelegt, wo der Verstoß gegen die Regeln erfolgte, mindestens 1m Abstand von der Bande.
 
-Nachdem sich die Spieler der Mannschaft, die den Regelverstoß begangen hat, auf mindestens 4 m vom Ball entfernt haben, wird der Ball nach dem Anpfiff des Kommissärs von der gegnerischen Mannschaft angeschlagen.
+Nachdem sich die Spieler der Mannschaft, die den Regelverstoß begangen hat, auf mindestens 4 Meter vom Ball entfernt haben, wird der Ball nach dem Anpfiff des Kommissärs von der gegnerischen Mannschaft angeschlagen.
 Ein Regelverstoß liegt auch dann vor, wenn der Abstand nicht eingehalten wurde, unerheblich davon, ob der Gegner den Ball berührt hat oder nicht.
-Bis zum erfolgten Anschlag, d.h. bis der Ball vom Angreifenden berührt wurde, muss die Distanz von 4 m eingehalten werden.
+Bis zum erfolgten Anschlag, d.h. bis der Ball vom Angreifenden berührt wurde, muss die Distanz von 4 Meter eingehalten werden.
 
-Ist der Freischlag weniger als 4 m vom Torhüter entfernt, hat das Abwehren des Balles so zu erfolgen, dass sich der Torverteidiger vor dem Anpfiff, im Strafraum, parallel zur Torlinie, maximal 15 cm davor aufstellt. Diese Position darf er erst verlassen, wenn der Ball angeschlagen worden ist.
+Ist der Freischlag weniger als 4 Meter vom Torhüter entfernt, hat das Abwehren des Balles so zu erfolgen, dass sich der Torverteidiger vor dem Anpfiff, im Strafraum, parallel zur Torlinie, maximal 15 cm davor aufstellt. Diese Position darf er erst verlassen, wenn der Ball angeschlagen worden ist.
 
 Ein Freischlag darf nur einmal angespielt werden, vor einer zweiten Ballberührung muss der Ball erst von einem anderen Spieler oder dessen Rad berührt werden. Das Berühren des Torgehäuses oder der Spielfeldeinfassung berechtigt nicht für einen zweiten Schlag.
 
@@ -450,19 +447,19 @@ b) Ein Freischlag muss auch dann noch ausgeführt werden, wenn die reguläre Spi
 Zu einem Tor kann ein nach Ablauf der regulären Spielzeit geschlagener Ball jedoch nur dann führen, wenn der Ball durch direkten Schuss oder Abwehrfehler ins Tor geht.
 Ein nach der Spielzeit ausgeführter Freischlag, welcher korrekt abgewehrt die Torauslinie geht, ergibt keinen Eckball mehr.
 Die beiden nicht beteiligten Spieler dürfen nicht eingreifen, auch nicht täuschend.
-Für regelwidrige Abwehr des Torverteidigers ist ein 4 m Ball zu verhängen.
+Für regelwidrige Abwehr des Torverteidigers ist ein 4-Meter-Ball zu verhängen.
 
-### 2.12 4m Ball
+### 2.12 4-Meter-Ball
 
-Der 4-Meter Ball ist die Strafe für Regelverstöße, die im eigenen Strafraum begangen worden sind.
+Der 4-Meter-Ball ist die Strafe für Regelverstöße, die im eigenen Strafraum begangen worden sind.
 
-Ein Spieler befindet sich im Strafraum, sobald er mit einem Teil des Rades oder Körpers den Boden im Strafraum berührt. Auch wenn er während einer Berührung des Strafraumes einen Regelverstoß außerhalb des Strafraumes begeht, gibt es einen 4-Meter Ball.
+Ein Spieler befindet sich im Strafraum, sobald er mit einem Teil des Rades oder Körpers den Boden im Strafraum berührt. Auch wenn er während einer Berührung des Strafraumes einen Regelverstoß außerhalb des Strafraumes begeht, gibt es einen 4-Meter-Ball.
 
-Folgende Regelverstöße außerhalb des eigenen Strafraumes führen zu einem 4-Meter:
+Folgende Regelverstöße außerhalb des eigenen Strafraumes führen zu einem 4-Meter-Ball:
 
 1. Wenn ein Spieler einen Gegenspieler durch einen rücksichtslosen Regelverstoß, ohne die Möglichkeit, den Ball zu spielen, foult, um dadurch einen möglichen Torerfolg zu verhindern. (zB: Foulspiel am nicht-ballführenden Spieler)
 
-2. Wenn ein nicht mehr spielberechtigter Spieler einen Gegenspieler oder den Ball aufhält, indem er absichtlich seinen sicheren Stand verlässt. Der sichere Stand gilt als verlassen, wenn der Spieler absichtlich beide Füße von ihrer ursprünglichen Position wegbewegt. Den Gegenspieler oder den Ball mit dem Rad aufzuhalten, ist nur erlaubt, wenn sich eine Hand am Lenker befindet.
+2. Wenn ein nicht mehr spielberechtigter Spieler einen Gegenspieler oder den Ball aufhält, indem er absichtlich seinen sicheren Stand verlässt. Der sichere Stand gilt als verlassen, wenn der Spieler absichtlich beide Füße von ihrer ursprünglichen Position wegbewegt. Den Gegenspieler oder den Ball mit dem Rad absichtlich aufzuhalten, führt nur dann nicht zu einem 4-Meter-Ball, wenn sich mindestens eine Hand am Lenker befindet.
 
 3. Absichtliches Handspiel außerhalb des Strafraums.
 
@@ -472,29 +469,29 @@ Folgende Regelverstöße außerhalb des eigenen Strafraumes führen zu einem 4-M
 
 6. Wenn ein Spieler, der den Ball neben seinem Vorderrad hat, einschussbereit vor dem leeren gegnerischen Tor vom Gegner behindert wird.
 
-c) Beim 4-Meter Ball haben sich außer dem Torverteidiger und dem Schießenden alle Spieler hinter der 4-Meter Ballmarke aufzuhalten. Nach Anpfiff muss der Ball direkt auf das Tor geschossen werden. Die beiden unbeteiligten Spieler dürfen hierbei in keiner Weise, störend oder täuschend beteiligt sein.
-Der Gegenspieler muss einen Abstand von 4 Meter zum 4-Meter Punkt einhalten und darf sich nur auf der gegenüberliegenden Spielfeldseite zur Anfahrtsstrecke des Schützen aufhalten. Die beiden nicht beteiligten Spieler dürfen erst nach dem Berühren des Balles wieder ins Spiel eingreifen.
-Begeht der zweite abwehrende Spieler einen Verstoß gegen diese Regeln, wird eine Wiederholung des 4-Meter Balls ausgesprochen.
+c) Beim 4-Meter-Ball haben sich außer dem Torverteidiger und dem Schießenden alle Spieler hinter der 4-Meter-Ballmarke aufzuhalten. Nach Anpfiff muss der Ball direkt auf das Tor geschossen werden. Die beiden unbeteiligten Spieler dürfen hierbei in keiner Weise, störend oder täuschend beteiligt sein.
+Der Gegenspieler muss einen Abstand von 4 Meter zum 4-Meter-Punkt einhalten und darf sich nur auf der gegenüberliegenden Spielfeldseite zur Anfahrtsstrecke des Schützen aufhalten. Die beiden nicht beteiligten Spieler dürfen erst nach dem Berühren des Balles wieder ins Spiel eingreifen.
+Begeht der zweite abwehrende Spieler einen Verstoß gegen diese Regeln, wird eine Wiederholung des 4-Meter-Balls ausgesprochen.
 Begeht der zweite Spieler der 4-Meter-Ball-ausführenden Mannschaft einen Regelverstoß, wird ein Freischlag gegen ihn ausgesprochen.
 
-d) Ein 4-Meter Ball darf nur einmal angeschlagen werden und muss direkt aufs Tor geschlagen werden.
-Das Vorbeifahren und Abstoppen beim Anfahren zum 4-Meter Punkt ist nicht erlaubt.
+d) Ein 4-Meter-Ball darf nur einmal angeschlagen werden und muss direkt aufs Tor geschlagen werden.
+Das Vorbeifahren und Abstoppen beim Anfahren zum 4-Meter-Punkt ist nicht erlaubt.
 Verstöße werden mit einem Freischlag geahndet.
 Das Zurückprallen des Balles vom Torgehäuse berechtigt nicht zu einem zweiten Schlag.
 
-e) Das Abwehren des 4-Meter Balls hat so zu erfolgen, dass sich der Torverteidiger vor dem Anpfiff mit dem Vorder- und Hinterrad unmittelbar neben der Torlinie, maximal 15 cm davor, parallel zur Torlinie, aufstellt. Diese Position darf er erst verlassen, wenn der 4-Meter Ball angeschlagen worden ist.
-Bei einem Verstoß hiergegen muss der 4-Meter Ball wiederholt werden.
+e) Das Abwehren des 4-Meter-Balls hat so zu erfolgen, dass sich der Torverteidiger vor dem Anpfiff mit dem Vorder- und Hinterrad unmittelbar neben der Torlinie, maximal 15 cm davor, parallel zur Torlinie, aufstellt. Diese Position darf er erst verlassen, wenn der 4-Meter-Ball angeschlagen worden ist.
+Bei einem Verstoß hiergegen muss der 4-Meter-Ball wiederholt werden.
 
-f) Ein 4m Ball muss auch noch ausgeführt werden, wenn die Spielzeit bei Halbzeit oder Spielende abgelaufen ist. Kommt der Schlusspfiff vor der Ausführung des 4-Meter Balls, muss der Kommissär diesen 4-Meter Ball noch anpfeifen, wenn der Torhüter bereit ist. Kommt der Schlusspfiff im Moment, da der Ball im Flug ist, aber die Torlinie noch nicht überschritten hat, ist es kein Tor und der 4-Meter Ball wird nicht mehr wiederholt.
-Kommt es noch zu einem 4-Meter Ball nach der abgelaufenen Zeit, kann dieser nur zu einem Tor führen, wenn der Ball ohne Beeinflussung durch die nicht am 4-Meter Ball beteiligten Spieler ins Tor geht. Als am 4-Meter Ball beteiligt gelten nur der 4-Meter Ball schlagende und der gegnerische Torhüter. Einen zweiten Schlag nach einem Abpraller darf der schlagende Spieler nicht ausführen.
-Ein nach der Zeit ausgeführter und korrekt abgewehrter 4-Meter Ball, welcher über die Torauslinie geht, ergibt keinen Eckball mehr.
-Bei regelwidriger Abwehr ist der 4-Meter Ball, falls kein Tor erzielt wurde, zu wiederholen.
-Bei nicht korrektem Ausüben des 4-Meter Balls, z.B. Abstoppen usw. bei einem nach der abgelaufenen Zeit ausgeführten 4-Meter Ball gibt es keine weitere Sanktion gegen den 4-Meter Ball-Ausführenden. Der 4-Meter Ball wird somit nicht mehr ausgeführt, das Spiel ist zu Ende.
+f) Ein 4-Meter-Ball muss auch noch ausgeführt werden, wenn die Spielzeit bei Halbzeit oder Spielende abgelaufen ist. Kommt der Schlusspfiff vor der Ausführung des 4-Meter-Balls, muss der Kommissär diesen 4-Meter-Ball noch anpfeifen, wenn der Torhüter bereit ist. Kommt der Schlusspfiff im Moment, da der Ball im Flug ist, aber die Torlinie noch nicht überschritten hat, ist kein Tor erzielt und der 4-Meter-Ball wird nicht wiederholt.
+Kommt es noch zu einem 4-Meter-Ball nach der abgelaufenen Zeit, kann dieser nur zu einem Tor führen, wenn der Ball ohne Beeinflussung durch die nicht am 4-Meter-Ball beteiligten Spieler ins Tor geht. Als am 4-Meter-Ball beteiligt gelten nur der 4-Meter-Ball-Schlagende und der gegnerische Torhüter. Einen zweiten Schlag nach einem Abpraller darf der schlagende Spieler nicht ausführen.
+Ein nach der Zeit ausgeführter und korrekt abgewehrter 4-Meter-Ball, welcher über die Torauslinie geht, ergibt keinen Eckball mehr.
+Bei regelwidriger Abwehr ist der 4-Meter-Ball, falls kein Tor erzielt wurde, zu wiederholen.
+Bei nicht korrektem Ausüben des 4-Meter-Balls, z.B. Abstoppen usw. bei einem nach der abgelaufenen Zeit ausgeführten 4-Meter-Ball gibt es keine weitere Sanktion gegen den 4-Meter-Ball-Ausführenden. Der 4-Meter-Ball wird somit nicht mehr ausgeführt, das Spiel ist zu Ende.
 
 ### 2.13 Pfeifsignale
 
-a) Spielbeginn, Eckball, 4 m Ball, Freischlag oder Neutralball werden auf Pfiff angeschlagen.
-Ein Eckball, 4 m Ball oder Freischlag darf nur einmal angeschlagen werden. Vor der nächsten Ballberührung muss der Ball einen anderen Spieler oder dessen Rad berührt haben.
+a) Spielbeginn, Eckball, 4-Meter-Ball, Freischlag oder Neutralball werden auf Pfiff angeschlagen.
+Ein Eckball, 4-Meter-Ball oder Freischlag darf nur einmal angeschlagen werden. Vor der nächsten Ballberührung muss der Ball einen anderen Spieler oder dessen Rad berührt haben.
 Nach dem Anschlag sind alle anderen Spieler wieder berechtigt, in das Spiel einzugreifen.
 
 b) Werden Schläge, die nur auf Pfiff angeschlagen werden dürfen, vor dem Pfiff ausgeführt, so müssen diese wiederholt werden.
@@ -502,15 +499,15 @@ b) Werden Schläge, die nur auf Pfiff angeschlagen werden dürfen, vor dem Pfiff
 c) Bei einem Ausball auf der Längsseite oder der verlängerten Torauslinie wird das Spiel abgepfiffen. Der Ball muss vom Kommissär sofort gesetzt werden und ist ohne Anpfiff wieder spielbar.
 Die Freigabe ist unabhängig von der Torsicherung, er kann also sofort gespielt werden.
 
-d) Bei allen Regelverstößen hat der Kommissär deutlich anzuzeigen, gegen wen der Freischlag oder 4 m Ball verhängt wurde.
+d) Bei allen Regelverstößen hat der Kommissär deutlich anzuzeigen, gegen wen der Freischlag oder 4-Meter-Ball verhängt wurde.
 Die klare und sofortige Anzeige durch Armhaltung hat auch bei Aus- und Eckbällen zu erfolgen.
 
-e) Freischlag, 4m Ball, Eckball und Neutralball sind anzupfeifen, sobald die Spieler den vorgeschriebenen Abstand eingenommen haben.
+e) Freischlag, 4-Meter-Ball, Eckball und Neutralball sind anzupfeifen, sobald die Spieler den vorgeschriebenen Abstand eingenommen haben.
 
 ### 2.14 Reklamieren / Ungebührliches Benehmen / Grobe Unsportlichkeiten / Verwarnungen
 
 a) Bei ungebührlichem Benehmen eines Spielers oder einer Mannschaft sind diese durch den Kommissär zu ermahnen oder zu verwarnen (Gelbe Karte).
-Ungebührliches Benehmen liegt vor:
+Ungebührliches Benehmen liegt insbesondere vor:
 - Wenn seitens der Spieler eine Kommissär-Entscheidung wiederholt kritisiert wird.
 - Auseinandersetzungen mit dem Partner, Gegner, Kampfgericht oder den Zuschauern herbeigeführt werden.
 - Wiederholt unberechtigt durch Handheben protestiert wird.
@@ -531,7 +528,7 @@ e) Bei groben Unsportlichkeiten ist dem betreffenden Spieler ohne vorherige Erma
 
 Grobe Unsportlichkeit liegt z.B. vor:
 - Wenn ein Spieler ein Foulspiel, ohne Aussicht auf den Ball, mit übertriebener Härte begeht und damit willentlich eine Verletzung des Gegenspielers in Kauf nimmt.
-- Tätlichkeiten gegenüber Spieler, Funktionäre oder Zuschauer.
+- Tätlichkeiten gegenüber Spielern, Funktionären oder Zuschauern.
 - Ein Kommissär wird beleidigt.
 - Werfen oder Schlagen des Balles gegen einen Kommissär.
 - Absichtliches Anfahren oder Anrempeln eines Kommissärs.
@@ -560,7 +557,7 @@ Anstelle des ausgeschlossenen Spielers kann im nächsten Spiel ein berechtigter 
 
 g) Bei Ausschluss beider Spieler einer Mannschaft aus dem Turnier gemäß Ziffer 2.14 e werden alle Spiele dieser Mannschaft annulliert. Die Mannschaft hat keinen Anspruch auf Rang und Preis.
 
-h) Bei Ausschluss beider Spieler einer Mannschaft an einem Spieltag einer laufenden Meisterschaftsrunde oder Punktspielrunde gemäß Ziffer 2.14 e werden die bereits ausgetragenen Spiele nach dem Ergebnis gewertet. Die restlichen Spiele werden für die betroffene Mannschaft mit 0:5 Toren gewertet.
+h) Bei Ausschluss beider Spieler einer Mannschaft an einem Spieltag einer laufenden Meisterschaftsrunde oder Punktspielrunde gemäß Ziffer 2.14 e werden die bereits ausgetragenen Spiele nach dem Ergebnis gewertet. Die nächsten beiden Spiele werden für die betroffene Mannschaft mit 0:5 Toren gewertet.
 
 i) Scheidet eine Mannschaft wegen Verletzung, Erkrankung oder mangels eines Ersatzspielers aus dem Turnier aus, sind alle durchgeführten Spiele dieser Mannschaft nach dem erzielten Resultat, die ausgefallenen Spiele mit 0:5 - Niederlagen zu werten.
 
@@ -568,13 +565,13 @@ j) **Vorgehen bei Verletzungen:**
 
 Wenn ein Spieler eine Verletzung durch Hochhalten des Armes anzeigt, kann der Kommissär das Spiel unterbrechen.
 
-Erkennt dieser die Verletzung nicht eindeutig, kann er durch Hochhalten des Armes anzeigen, dass er das Zeichen des Spielers wahrgenommen hat, muss aber nicht zwingend das Spiel unterbrechen. Der Kommissär muss beurteilen, inwieweit die angezeigte Verletzung nicht nur vorgetäuscht ist, z.B. wenn ein Raddefekt beim Spieler vorliegt. In diesem Fall wird das Spiel nicht unterbrochen.
+Erkennt dieser die Verletzung nicht eindeutig, kann er anzeigen, dass er das Zeichen des Spielers wahrgenommen hat, muss aber nicht zwingend das Spiel unterbrechen. Der Kommissär muss beurteilen, inwieweit die angezeigte Verletzung nicht nur vorgetäuscht ist, z.B. wenn ein Raddefekt beim Spieler vorliegt. In diesem Fall wird das Spiel nicht unterbrochen.
 
 Vermutet der Kommissär eine Verletzung, unterbricht er das Spiel, lässt die Zeit anhalten, gibt einem Betreuer und/oder Arzt das Zeichen, dass diese jetzt die Spielfläche betreten dürfen.
 
 Es dürfen immer nur ein Betreuer und der Arzt sowie Sanitäter die Spielfläche betreten.
 
-Betreten der Betreuer oder der Arzt die Spielfläche bevor der Kommissär das Zeichen dazu gab, wird ihr Team mit einem 4 Meter bestraft.
+Betreten der Betreuer oder der Arzt die Spielfläche bevor der Kommissär das Zeichen dazu gab, wird ihr Team mit einem 4-Meter-Ball bestraft, wenn das Spiel dabei beeinflusst wird.
 
 Während verletzungsbedingten Unterbrechungen können die Räder ausgetauscht und hinter der Bande (Coachingzone) repariert werden.
 
@@ -596,11 +593,11 @@ Die Betreuer der gegnerischen Mannschaft dürfen während der verletzungsbedingt
 
 Jeder gültige Schlag in das Tor wird als erzieltes Tor gezählt.
 
-Nach jedem gültigen Torschlag, sowie bei Halbzeit und bei Spielende, ist der Spielstand laut bekannt zu geben.
+Nach jedem gültigen Torschlag, sowie bei Halbzeit und bei Spielende, soll der Spielstand laut bekannt gegeben werden.
 
 Die erzielten gültigen Tore sind vom Schriftführer des Kampfgerichts fortlaufend schriftlich festzuhalten.
 
-Auf einer Anzeigetafel sollte der aktuelle Spielstand den Spielern und den Zuschauern angezeigt werden.
+Auf einer Anzeigetafel soll der aktuelle Spielstand den Spielern und den Zuschauern angezeigt werden.
 
 Sieger eines Spieles ist die Mannschaft, die mehr Tore erzielt hat. Haben beide Mannschaften gleich viel Tore erzielt, ist das Spiel unentschieden.
 
@@ -614,7 +611,7 @@ Die Rangliste eines Wettbewerbes errechnet sich aus der Addition der erzielten P
 
 Werden Ausscheidungsspiele usw. ausgetragen, werden die erzielten Punkte nur für die entsprechende Runde gewertet. Es können aber z.B. auch Punkte einer Vor- und einer Rückrunde oder mehrerer Runden zusammengezählt werden.
 
-Endsieger ist die Mannschaft, welche die höchste Punktzahl erreicht hat.
+Sieger ist die Mannschaft, welche die höchste Punktzahl erreicht hat.
 
 ### 3.3 Punktgleichheit / Entscheidungsspiele
 
@@ -626,18 +623,18 @@ Ergeben sich auch hierbei gleiche Werte, müssen Entscheidungsspiele gemäß Zif
 
 b) **Endrunde bei Meisterschaften, nationalen und internationalen Turnieren:**
 
-Sind zwei Mannschaften, die für den Sieg in Frage kommen, punktgleich, wird zwischen diesen ein Entscheidungsspiel nach Ziffer 1.12 c) ausgetragen. Endet dieses unentschieden, wird ein 4 m - Schießen nach Ziffer 3.4 ausgetragen.
+Sind zwei Mannschaften, die für den Sieg in Frage kommen, punktgleich, wird zwischen diesen ein Entscheidungsspiel nach Ziffer 1.12 c) ausgetragen. Endet dieses unentschieden, wird ein 4-Meter-Schießen nach Ziffer 3.4 ausgetragen.
 
 Sind mehr als zwei Mannschaften, die für den Sieg in Frage kommen, punktgleich, werden die Spiele dieser Mannschaften untereinander gewertet.
-Die beiden Punktbesten dieser Wertung tragen ein Entscheidungsspiel nach Ziffer 1.12 c) aus. Endet dieses unentschieden, wird ein 4 m - Schiessen nach Ziffer 3.4 ausgetragen.
+Die beiden Punktbesten dieser Wertung tragen ein Entscheidungsspiel nach Ziffer 1.12 c) aus. Endet dieses unentschieden, wird ein 4-Meter-Schießen nach Ziffer 3.4 ausgetragen.
 
 Sind mehr als zwei Mannschaften nach der Wertung der Spiele untereinander punktgleich, wird das Torergebnis dieser Wertung zur Ermittlung der beiden besten Mannschaften herangezogen.
 Die beiden Mannschaften mit der besten Tordifferenz, falls diese bei mehr als zwei Mannschaften gleich ist, die beiden mit den am meisten erzielten Toren, tragen ein Entscheidungsspiel gemäß Ziffer 1.12 c) aus.
-Endet dieses unentschieden, wird ein 4 m - Schießen gemäß Ziffer 3.4 ausgetragen.
+Endet dieses unentschieden, wird ein 4-Meter-Schießen gemäß Ziffer 3.4 ausgetragen.
 
 Ist auch das Torergebnis von mehr als zwei Mannschaften genau gleich, wird das Torergebnis aus der gesamten Endrunde zur Ermittlung der beiden besten Mannschaften herangezogen.
 Die beiden Mannschaften mit der besten Tordifferenz, falls diese bei mehr als zwei Mannschaften gleich ist, die beiden mit den am meisten erzielten Toren, tragen ein Entscheidungsspiel gemäß Ziffer 1.12 c) aus.
-Endet dieses unentschieden, wird ein 4 m - Schießen gemäß Ziffer 3.4 ausgetragen.
+Endet dieses unentschieden, wird ein 4-Meter-Schießen gemäß Ziffer 3.4 ausgetragen.
 
 Nur wenn in der Endrunde mehr als zwei Mannschaften punktgleich und gemäß der beschriebenen Methode die beiden besten Mannschaften nicht ermittelbar sind, tragen mehr als zwei Mannschaften Entscheidungsspiele - jeder gegen jeden- aus.
 
@@ -645,11 +642,11 @@ Die Reihenfolge dieser Spiele wird ausgelost, ebenfalls das Anspielrecht.
 
 Die Mannschaft mit den meisten Punkten aus dem oder den Entscheidungsspielen ist Sieger.
 
-Sind nach dem oder den Entscheidungsspielen wiederum zwei oder mehrere Mannschaften, die für den Sieg in Frage kommen, punktgleich, so wird ein 4 m - Schießen gemäß Ziffer 3.4 ausgetragen.
-Für jedes gewonnene 4 m - Schießen erhält eine Mannschaft drei Punkte bei einer Niederlage null Punkte. Die Mannschaft mit der höchsten Punktzahl ist Sieger.
+Sind nach dem oder den Entscheidungsspielen wiederum zwei oder mehrere Mannschaften, die für den Sieg in Frage kommen, punktgleich, so wird ein 4-Meter-Schießen gemäß Ziffer 3.4 ausgetragen.
+Für jedes gewonnene 4-Meter-Schießen erhält eine Mannschaft drei Punkte bei einer Niederlage null Punkte. Die Mannschaft mit der höchsten Punktzahl ist Sieger.
 
-Sind die Mannschaften um den Sieg immer noch punktgleich, ist die Mannschaft Sieger, die aus dem 4 m - Schießen die beste Tordifferenz oder gegebenenfalls die meisten Tore erzielt hat.
-Ist immer noch alles gleich, wird das 4 m - Schießen mit je einem 4m Ball pro Mannschaft fortgesetzt bis zur Entscheidung.
+Sind die Mannschaften um den Sieg immer noch punktgleich, ist die Mannschaft Sieger, die aus dem 4-Meter-Schießen die beste Tordifferenz oder gegebenenfalls die meisten Tore erzielt hat.
+Ist immer noch alles gleich, wird das 4-Meter-Schießen mit je einem 4-Meter-Ball pro Mannschaft fortgesetzt bis zur Entscheidung.
 
 Die an den Entscheidungsspielen beteiligten Mannschaften werden nach der neuen Rangfolge nach den Entscheidungsspielen gewertet. Die nicht um den Sieg spielenden Mannschaften werden nach Punkten, Tordifferenz und den mehr erzielten Toren gewertet. Ist alles gleich, zählt die Direktbegegnung; war die unentschieden, muss ein Entscheidungsspiel ausgetragen werden, sofern es um ein Weiterkommen in eine nächste Runde oder einen Auf- oder Abstieg geht.
 
@@ -658,19 +655,19 @@ c) **Welt- und Kontinental-Meisterschaften / Welt- und Kontinental-Cup:**
 Bei diesen Wettbewerben wird um alle Medaillenränge genau gleich vorgegangen wie bei Ziffer 3.3 b).
 
 Die Mannschaften außerhalb der Medaillenränge werden nach den regulären Punkten, Tordifferenz, mehr erzielte Tore klassifiziert.
-Wenn alles gleich ist wird die Direktbegegnung gewertet, endete diese unentschieden, muss ein Entscheidungsspiel ausgetragen werden.
+Wenn alles gleich ist, wird die Direktbegegnung gewertet, endete diese unentschieden, muss ein Entscheidungsspiel ausgetragen werden.
 
-### 3.4 4 Meter - Schießen
+### 3.4 4-Meter-Schießen
 
-Sind nach den Entscheidungsspielen zwei oder mehrere Mannschaften wiederum punktgleich, muss ein 4 m - Schießen ausgetragen werden.
-Beim erstmaligen 4 m - Schießen muss jeder Spieler der beteiligten Mannschaften je zwei 4m Bälle auf das gegnerische Tor schlagen.
+Sind nach den Entscheidungsspielen zwei oder mehrere Mannschaften wiederum punktgleich, muss ein 4-Meter-Schießen ausgetragen werden.
+Beim erstmaligen 4-Meter-Schießen muss jeder Spieler der beteiligten Mannschaften je zwei 4-Meter-Bälle auf das gegnerische Tor schlagen.
 
-Der Kommissär muss die erstschlagende Mannschaft auslosen, jede Mannschaft muss ihren erstschlagenden Spieler bekannt geben, dann werden abwechselnd die 4m Bälle geschlagen. Die Schießenden müssen in der gleichen Reihenfolge ihre je zwei Bälle aufs Tor des Gegners schlagen.
+Der Kommissär muss die erstschlagende Mannschaft auslosen, jede Mannschaft muss ihren erstschlagenden Spieler bekannt geben, dann werden abwechselnd die 4-Meter-Bälle geschlagen. Die Schießenden müssen in der gleichen Reihenfolge ihre je zwei Bälle aufs Tor des Gegners schlagen.
 
 Der Torhüter kann innerhalb der Mannschaft ausgewechselt werden.
 
 Die siegreiche Mannschaft erhält drei Punkte.
-Ist nach dem 4 m - Schießen noch keine Entscheidung gefallen, wird es um je einen Schlag pro Mannschaft fortgesetzt bis zur Entscheidung.
+Ist nach dem 4-Meter-Schießen noch keine Entscheidung gefallen, wird es um je einen Schlag pro Mannschaft fortgesetzt bis zur Entscheidung.
 
 ### 3.5 Einsprüche / UCI-Reglement
 
@@ -693,9 +690,3 @@ c) Einsprüche gegen das Spielfeld, den Ball, die Tore usw., müssen vor dem Spi
 | Bild 5 | Ungültiges Tor (Hand seitlich wischend) |
 | Bild 6 | Time out (Hände über dem Kopf zu einem T geformt) |
 
----
-
-
-## Anhang 2: UCI Ranglisten, Weltmeisterschaften und UCI Radball-Weltcup
-
-Die Regelungen zu UCI Ranglisten, Weltmeisterschaften und zum UCI Radball-Weltcup sind im offiziellen UCI-Reglement für Hallenradsport festgelegt. Es gelten die jeweils aktuellen internationalen Bestimmungen der UCI.
